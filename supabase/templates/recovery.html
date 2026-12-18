@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reset your password | Veyra</title>
+</head>
+<body style="margin:0;padding:0;background:#f6f8fc;color:#111e38;font-family:Arial,sans-serif;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#f6f8fc;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:520px;background:#ffffff;border:1px solid #e0e5ef;border-radius:16px;">
+          <tr>
+            <td style="padding:28px 32px 20px;border-bottom:1px solid #e0e5ef;">
+              <span style="font-size:25px;font-weight:bold;color:#245af3;letter-spacing:-1px;">Veyra</span>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:32px;">
+              <h1 style="margin:0 0 16px;font-size:26px;line-height:1.25;color:#111e38;">Reset your password</h1>
+              <p style="margin:0 0 24px;font-size:15px;line-height:1.6;color:#56657d;">We received a request to reset the password for your Veyra account. Use the secure link below to choose a new password.</p>
+              <table role="presentation" cellspacing="0" cellpadding="0">
+                <tr>
+                  <td bgcolor="#245af3" style="border-radius:8px;">
+                    <a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:14px 24px;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;border-radius:8px;">Reset password</a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:24px 0 0;font-size:13px;line-height:1.6;color:#56657d;">If you didn't request a password reset, you can ignore this email. Your password will stay the same.</p>
+              <p style="margin:16px 0 0;font-size:12px;line-height:1.6;color:#56657d;">If the button doesn't work, copy this link into your browser:<br><a href="{{ .ConfirmationURL }}" style="color:#245af3;word-break:break-all;">{{ .ConfirmationURL }}</a></p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 32px;border-top:1px solid #e0e5ef;font-size:12px;color:#56657d;">Veyra &middot; Account security</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

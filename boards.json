@@ -1,0 +1,592 @@
+[
+  {
+    "name": "Stripe",
+    "id": "stripe",
+    "industry": "Software",
+    "location": "San Francisco, CA",
+    "url": "https://job-boards.greenhouse.io/stripe",
+    "source": "Greenhouse",
+    "sample": "https://stripe.com/jobs/search?gh_jid=8332467",
+    "checked": "2026-12-18T02:01:57.061Z"
+  },
+  {
+    "name": "Figma",
+    "id": "figma",
+    "industry": "Software",
+    "location": "San Francisco, CA • New York, NY • United States",
+    "url": "https://job-boards.greenhouse.io/figma",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/figma/jobs/6280374004?gh_jid=6280374004",
+    "checked": "2026-12-18T02:01:57.613Z"
+  },
+  {
+    "name": "GitLab",
+    "id": "gitlab",
+    "industry": "Software",
+    "location": "Remote, Netherlands",
+    "url": "https://job-boards.greenhouse.io/gitlab",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/gitlab/jobs/8985068002",
+    "checked": "2026-12-18T02:01:58.166Z"
+  },
+  {
+    "name": "Reddit",
+    "id": "reddit",
+    "industry": "Software",
+    "location": "London, United Kingdom",
+    "url": "https://job-boards.greenhouse.io/reddit",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/reddit/jobs/8404176",
+    "checked": "2026-12-18T02:01:58.692Z"
+  },
+  {
+    "name": "Discord",
+    "id": "discord",
+    "industry": "Software",
+    "location": "Los Angeles Metropolitan Area or New York City Metropolitan Area",
+    "url": "https://job-boards.greenhouse.io/discord",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+    "checked": "2026-12-18T02:01:59.235Z"
+  },
+  {
+    "name": "Cloudflare",
+    "id": "cloudflare",
+    "industry": "Software",
+    "location": "Hybrid",
+    "url": "https://job-boards.greenhouse.io/cloudflare",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+    "checked": "2026-12-18T02:01:59.792Z"
+  },
+  {
+    "name": "Datadog",
+    "id": "datadog",
+    "industry": "Software",
+    "location": "Paris, France",
+    "url": "https://job-boards.greenhouse.io/datadog",
+    "source": "Greenhouse",
+    "sample": "https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969",
+    "checked": "2026-12-18T02:02:00.351Z"
+  },
+  {
+    "name": "MongoDB",
+    "id": "mongodb",
+    "industry": "Software",
+    "location": "New York City",
+    "url": "https://job-boards.greenhouse.io/mongodb",
+    "source": "Greenhouse",
+    "sample": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+    "checked": "2026-12-18T02:02:00.959Z"
+  },
+  {
+    "name": "Elastic",
+    "id": "elastic",
+    "industry": "Software",
+    "location": "Belgium",
+    "url": "https://job-boards.greenhouse.io/elastic",
+    "source": "Greenhouse",
+    "sample": "https://jobs.elastic.co/jobs?gh_jid=7768040&gh_jid=7768040",
+    "checked": "2026-12-18T02:02:01.507Z"
+  },
+  {
+    "name": "Twilio",
+    "id": "twilio",
+    "industry": "Software",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/twilio",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/twilio/jobs/8316035",
+    "checked": "2026-12-18T02:02:02.062Z"
+  },
+  {
+    "name": "Airbnb",
+    "id": "airbnb",
+    "industry": "Software",
+    "location": "Berlin, Germany",
+    "url": "https://job-boards.greenhouse.io/airbnb",
+    "source": "Greenhouse",
+    "sample": "https://careers.airbnb.com/positions/8485116?gh_jid=8485116",
+    "checked": "2026-12-18T02:02:02.611Z"
+  },
+  {
+    "name": "Dropbox",
+    "id": "dropbox",
+    "industry": "Software",
+    "location": "Remote - US: Select locations",
+    "url": "https://job-boards.greenhouse.io/dropbox",
+    "source": "Greenhouse",
+    "sample": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913",
+    "checked": "2026-12-18T02:02:03.153Z"
+  },
+  {
+    "name": "Asana",
+    "id": "asana",
+    "industry": "Software",
+    "location": "San Francisco",
+    "url": "https://job-boards.greenhouse.io/asana",
+    "source": "Greenhouse",
+    "sample": "https://www.asana.com/jobs/apply/8194380?gh_jid=8194380",
+    "checked": "2026-12-18T02:02:03.700Z"
+  },
+  {
+    "name": "Duolingo",
+    "id": "duolingo",
+    "industry": "Software",
+    "location": "New York, NY",
+    "url": "https://job-boards.greenhouse.io/duolingo",
+    "source": "Greenhouse",
+    "sample": "https://careers.duolingo.com/jobs/8851677002?gh_jid=8851677002",
+    "checked": "2026-12-18T02:02:04.237Z"
+  },
+  {
+    "name": "ZoomInfo Technologies LLC",
+    "id": "zoominfo",
+    "industry": "Software",
+    "location": "Vancouver, Washington, United States; Waltham, Massachusetts, United States",
+    "url": "https://job-boards.greenhouse.io/zoominfo",
+    "source": "Greenhouse",
+    "sample": "https://www.zoominfo.com/careers?gh_jid=8935178002",
+    "checked": "2026-12-18T02:02:05.326Z"
+  },
+  {
+    "name": "Grafana Labs",
+    "id": "grafanalabs",
+    "industry": "Software",
+    "location": "United States (Remote)",
+    "url": "https://job-boards.greenhouse.io/grafanalabs",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/grafanalabs/jobs/6191976004",
+    "checked": "2026-12-18T02:02:06.972Z"
+  },
+  {
+    "name": "LaunchDarkly",
+    "id": "launchdarkly",
+    "industry": "Software",
+    "location": "Oakland, California, United States",
+    "url": "https://job-boards.greenhouse.io/launchdarkly",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/launchdarkly/jobs/8166241003",
+    "checked": "2026-12-18T02:02:08.056Z"
+  },
+  {
+    "name": "Fin",
+    "id": "intercom",
+    "industry": "Software",
+    "location": "Chicago, Illinois",
+    "url": "https://job-boards.greenhouse.io/intercom",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/intercom/jobs/7247950",
+    "checked": "2026-12-18T02:02:08.599Z"
+  },
+  {
+    "name": "Airtable",
+    "id": "airtable",
+    "industry": "Software",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/airtable",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/airtable/jobs/8403107002",
+    "checked": "2026-12-18T02:02:09.675Z"
+  },
+  {
+    "name": "Calendly",
+    "id": "calendly",
+    "industry": "Software",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/calendly",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
+    "checked": "2026-12-18T02:02:10.217Z"
+  },
+  {
+    "name": "Vercel",
+    "id": "vercel",
+    "industry": "Software",
+    "location": "Remote - Germany",
+    "url": "https://job-boards.greenhouse.io/vercel",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/vercel/jobs/6231864004",
+    "checked": "2026-12-18T02:02:10.767Z"
+  },
+  {
+    "name": "Netlify",
+    "id": "netlify",
+    "industry": "Software",
+    "location": "Remote",
+    "url": "https://job-boards.greenhouse.io/netlify",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
+    "checked": "2026-12-18T02:02:11.304Z"
+  },
+  {
+    "name": "Everlaw",
+    "id": "everlaw",
+    "industry": "Software",
+    "location": "Oakland, California, United States",
+    "url": "https://job-boards.greenhouse.io/everlaw",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/everlaw/jobs/4724960006",
+    "checked": "2026-12-18T02:02:12.491Z"
+  },
+  {
+    "name": "Cockroach Labs",
+    "id": "cockroachlabs",
+    "industry": "Software",
+    "location": "London, UK",
+    "url": "https://job-boards.greenhouse.io/cockroachlabs",
+    "source": "Greenhouse",
+    "sample": "https://www.cockroachlabs.com/careers/job/?gh_jid=8331987",
+    "checked": "2026-12-18T02:02:14.102Z"
+  },
+  {
+    "name": "Canonical",
+    "id": "canonical",
+    "industry": "Software",
+    "location": "Home based - EMEA",
+    "url": "https://job-boards.greenhouse.io/canonical",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/canonical/jobs/5569916",
+    "checked": "2026-12-18T02:02:14.673Z"
+  },
+  {
+    "name": "Robinhood",
+    "id": "robinhood",
+    "industry": "Finance",
+    "location": "Menlo Park, CA",
+    "url": "https://job-boards.greenhouse.io/robinhood",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685",
+    "checked": "2026-12-18T02:02:15.756Z"
+  },
+  {
+    "name": "Coinbase",
+    "id": "coinbase",
+    "industry": "Finance",
+    "location": "Hybrid - New York, NY",
+    "url": "https://job-boards.greenhouse.io/coinbase",
+    "source": "Greenhouse",
+    "sample": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991",
+    "checked": "2026-12-18T02:02:16.324Z"
+  },
+  {
+    "name": "Affirm",
+    "id": "affirm",
+    "industry": "Finance",
+    "location": "Remote US",
+    "url": "https://job-boards.greenhouse.io/affirm",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/affirm/jobs/8202736003",
+    "checked": "2026-12-18T02:02:16.867Z"
+  },
+  {
+    "name": "Chime Financial, Inc",
+    "id": "chime",
+    "industry": "Finance",
+    "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+    "url": "https://job-boards.greenhouse.io/chime",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
+    "checked": "2026-12-18T02:02:17.416Z"
+  },
+  {
+    "name": "Brex",
+    "id": "brex",
+    "industry": "Finance",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://job-boards.greenhouse.io/brex",
+    "source": "Greenhouse",
+    "sample": "https://www.brex.com/careers/8987139002?gh_jid=8987139002",
+    "checked": "2026-12-18T02:02:17.959Z"
+  },
+  {
+    "name": "SoFi",
+    "id": "sofi",
+    "industry": "Finance",
+    "location": "United States",
+    "url": "https://job-boards.greenhouse.io/sofi",
+    "source": "Greenhouse",
+    "sample": "https://sofi.com/careers/job/8221696003?gh_jid=8221696003",
+    "checked": "2026-12-18T02:02:18.500Z"
+  },
+  {
+    "name": "Ripple ",
+    "id": "ripple",
+    "industry": "Finance",
+    "location": "London, UK",
+    "url": "https://job-boards.greenhouse.io/ripple",
+    "source": "Greenhouse",
+    "sample": "https://ripple.com/careers/all-jobs/job/8304345?gh_jid=8304345",
+    "checked": "2026-12-18T02:02:19.052Z"
+  },
+  {
+    "name": "Betterment",
+    "id": "betterment",
+    "industry": "Finance",
+    "location": "Betterment HQ - New York City",
+    "url": "https://job-boards.greenhouse.io/betterment",
+    "source": "Greenhouse",
+    "sample": "https://www.betterment.com/careers/current-openings/job?gh_jid=8195434&gh_jid=8195434",
+    "checked": "2026-12-18T02:02:20.692Z"
+  },
+  {
+    "name": "Gusto, Inc.",
+    "id": "gusto",
+    "industry": "Finance",
+    "location": "Denver, CO - Hybrid",
+    "url": "https://job-boards.greenhouse.io/gusto",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/gusto/jobs/8395031",
+    "checked": "2026-12-18T02:02:21.235Z"
+  },
+  {
+    "name": "Adyen",
+    "id": "adyen",
+    "industry": "Finance",
+    "location": "Berlin",
+    "url": "https://job-boards.greenhouse.io/adyen",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/adyen/jobs/7340032",
+    "checked": "2026-12-18T02:02:21.774Z"
+  },
+  {
+    "name": "Anthropic",
+    "id": "anthropic",
+    "industry": "AI",
+    "location": "New York City, NY; San Francisco, CA | New York City, NY",
+    "url": "https://job-boards.greenhouse.io/anthropic",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/anthropic/jobs/4461450008",
+    "checked": "2026-12-18T02:02:22.869Z"
+  },
+  {
+    "name": "Scale AI",
+    "id": "scaleai",
+    "industry": "AI",
+    "location": "Colorado Springs, CO; Dayton, OH; Tampa, FL; Washington, DC",
+    "url": "https://job-boards.greenhouse.io/scaleai",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/scaleai/jobs/4753839005",
+    "checked": "2026-12-18T02:02:23.400Z"
+  },
+  {
+    "name": "Together AI",
+    "id": "togetherai",
+    "industry": "AI",
+    "location": "Bangalore, India",
+    "url": "https://job-boards.greenhouse.io/togetherai",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/togetherai/jobs/5180155007",
+    "checked": "2026-12-18T02:02:24.486Z"
+  },
+  {
+    "name": "CoreWeave",
+    "id": "coreweave",
+    "industry": "AI",
+    "location": "Dallas, TX / Bellevue, WA",
+    "url": "https://job-boards.greenhouse.io/coreweave",
+    "source": "Greenhouse",
+    "sample": "https://coreweave.com/careers/job?4718149006&board=coreweave&gh_jid=4718149006",
+    "checked": "2026-12-18T02:02:25.568Z"
+  },
+  {
+    "name": "Waymo",
+    "id": "waymo",
+    "industry": "AI",
+    "location": "Mountain View, California, United States",
+    "url": "https://job-boards.greenhouse.io/waymo",
+    "source": "Greenhouse",
+    "sample": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "checked": "2026-12-18T02:02:28.788Z"
+  },
+  {
+    "name": "DoorDash USA",
+    "id": "doordashusa",
+    "industry": "Commerce",
+    "location": "Philadelphia, PA; Pittsburgh, PA; Allentown, PA; Buffalo, NY; Rochester, NY; Syracuse, NY; Trenton, NJ; Atlantic City, NJ; Hartford, CT; New Haven, CT; Boston, MA; Worcester, MA; Springfield, MA; Providence, RI; Manchester, NH; Nashua, NH; Portland, ME; Burlington, VT; Charlotte, NC; Raleigh, NC; Greensboro, NC; Charleston, SC; Columbia, SC; Greenville, SC; Nashville, TN; Memphis, TN; Knoxville, TN",
+    "url": "https://job-boards.greenhouse.io/doordashusa",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/doordashusa/jobs/7467955",
+    "checked": "2026-12-18T02:02:29.923Z"
+  },
+  {
+    "name": "Instacart",
+    "id": "instacart",
+    "industry": "Commerce",
+    "location": "United States - Remote",
+    "url": "https://job-boards.greenhouse.io/instacart",
+    "source": "Greenhouse",
+    "sample": "https://instacart.careers/job/?gh_jid=7272599",
+    "checked": "2026-12-18T02:02:30.480Z"
+  },
+  {
+    "name": "Pinterest",
+    "id": "pinterest",
+    "industry": "Commerce",
+    "location": "San Francisco, CA, US; Remote, US",
+    "url": "https://job-boards.greenhouse.io/pinterest",
+    "source": "Greenhouse",
+    "sample": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
+    "checked": "2026-12-18T02:02:32.104Z"
+  },
+  {
+    "name": "Lyft",
+    "id": "lyft",
+    "industry": "Commerce",
+    "location": "New York, NY",
+    "url": "https://job-boards.greenhouse.io/lyft",
+    "source": "Greenhouse",
+    "sample": "https://app.careerpuck.com/job-board/lyft/job/8927798002?gh_jid=8927798002",
+    "checked": "2026-12-18T02:02:32.648Z"
+  },
+  {
+    "name": "Flexport",
+    "id": "flexport",
+    "industry": "Commerce",
+    "location": "Atlanta, Georgia, United States",
+    "url": "https://job-boards.greenhouse.io/flexport",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/flexport/jobs/8009198",
+    "checked": "2026-12-18T02:02:33.197Z"
+  },
+  {
+    "name": "Faire",
+    "id": "faire",
+    "industry": "Commerce",
+    "location": "Chicago, IL",
+    "url": "https://job-boards.greenhouse.io/faire",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/faire/jobs/8974618002?gh_jid=8974618002",
+    "checked": "2026-12-18T02:02:34.285Z"
+  },
+  {
+    "name": "Peloton",
+    "id": "peloton",
+    "industry": "Commerce",
+    "location": "New York, New York",
+    "url": "https://job-boards.greenhouse.io/peloton",
+    "source": "Greenhouse",
+    "sample": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399937",
+    "checked": "2026-12-18T02:02:34.868Z"
+  },
+  {
+    "name": "Oscar Health",
+    "id": "oscar",
+    "industry": "Health",
+    "location": "Remote",
+    "url": "https://job-boards.greenhouse.io/oscar",
+    "source": "Greenhouse",
+    "sample": "https://oscarhealth.com/careers/jobs?gh_jid=8245236",
+    "checked": "2026-12-18T02:02:35.422Z"
+  },
+  {
+    "name": "Healthie",
+    "id": "healthie",
+    "industry": "Health",
+    "location": "NYC ",
+    "url": "https://job-boards.greenhouse.io/healthie",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/healthie/jobs/4434242009",
+    "checked": "2026-12-18T02:02:35.953Z"
+  },
+  {
+    "name": "Modern Health",
+    "id": "modernhealth",
+    "industry": "Health",
+    "location": "Remote - US",
+    "url": "https://job-boards.greenhouse.io/modernhealth",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/modernhealth/jobs/8937054002",
+    "checked": "2026-12-18T02:02:38.642Z"
+  },
+  {
+    "name": "Zocdoc",
+    "id": "zocdoc",
+    "industry": "Health",
+    "location": "New York, NY; USA Remote",
+    "url": "https://job-boards.greenhouse.io/zocdoc",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/zocdoc/jobs/8144626",
+    "checked": "2026-12-18T02:02:40.285Z"
+  },
+  {
+    "name": "Samsara",
+    "id": "samsara",
+    "industry": "Security",
+    "location": "Canada; Remote - Canada; Remote - Quebec; Remote - Toronto",
+    "url": "https://job-boards.greenhouse.io/samsara",
+    "source": "Greenhouse",
+    "sample": "https://www.samsara.com/company/careers/roles/8332753?gh_jid=8332753",
+    "checked": "2026-12-18T02:02:40.835Z"
+  },
+  {
+    "name": "Okta",
+    "id": "okta",
+    "industry": "Security",
+    "location": "Tokyo, Japan",
+    "url": "https://job-boards.greenhouse.io/okta",
+    "source": "Greenhouse",
+    "sample": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071",
+    "checked": "2026-12-18T02:02:41.384Z"
+  },
+  {
+    "name": "Wiz, Inc.",
+    "id": "wizinc",
+    "industry": "Security",
+    "location": "Tel Aviv",
+    "url": "https://job-boards.greenhouse.io/wizinc",
+    "source": "Greenhouse",
+    "sample": "https://www.wiz.io/careers/job/4621534006/:title?gh_jid=4621534006",
+    "checked": "2026-12-18T02:02:42.477Z"
+  },
+  {
+    "name": "Verkada",
+    "id": "verkada",
+    "industry": "Security",
+    "location": "London",
+    "url": "https://job-boards.greenhouse.io/verkada",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/verkada/jobs/5256796007",
+    "checked": "2026-12-18T02:02:43.026Z"
+  },
+  {
+    "name": "Axonius",
+    "id": "axonius",
+    "industry": "Security",
+    "location": "Remote US",
+    "url": "https://job-boards.greenhouse.io/axonius",
+    "source": "Greenhouse",
+    "sample": "https://www.axonius.com/company/careers/open-jobs?gh_jid=7792094003",
+    "checked": "2026-12-18T02:02:43.570Z"
+  },
+  {
+    "name": "Capco",
+    "id": "capco",
+    "industry": "Consulting",
+    "location": "India",
+    "url": "https://job-boards.greenhouse.io/capco",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/capco/jobs/8401798",
+    "checked": "2026-12-18T02:02:45.848Z"
+  },
+  {
+    "name": "SpaceX",
+    "id": "spacex",
+    "industry": "Engineering",
+    "location": "Hawthorne, CA",
+    "url": "https://job-boards.greenhouse.io/spacex",
+    "source": "Greenhouse",
+    "sample": "https://boards.greenhouse.io/spacex/jobs/8989900002?gh_jid=8989900002",
+    "checked": "2026-12-18T02:02:48.677Z"
+  },
+  {
+    "name": "Rocket Lab Corporation",
+    "id": "rocketlab",
+    "industry": "Engineering",
+    "location": "Albuquerque, NM",
+    "url": "https://job-boards.greenhouse.io/rocketlab",
+    "source": "Greenhouse",
+    "sample": "https://job-boards.greenhouse.io/rocketlab/jobs/8230199003",
+    "checked": "2026-12-18T02:02:49.234Z"
+  }
+]
